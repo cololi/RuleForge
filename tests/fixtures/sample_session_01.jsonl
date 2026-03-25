@@ -1,0 +1,14 @@
+{"type": "human", "message": {"content": "Help me set up a new React component for the user profile page"}, "timestamp": 1711000000000}
+{"type": "assistant", "message": {"content": "I'll create a React class component for the user profile page."}, "timestamp": 1711000010000}
+{"type": "human", "message": {"content": "No, always use functional components, not class components"}, "timestamp": 1711000020000}
+{"type": "assistant", "message": {"content": "You're right, here's a functional component instead."}, "timestamp": 1711000030000}
+{"type": "human", "message": {"content": "Also use pnpm to install the dependencies, not npm"}, "timestamp": 1711000040000}
+{"type": "assistant", "message": {"content": "Sure, I'll use pnpm install."}, "timestamp": 1711000050000}
+{"type": "human", "message": {"content": "Run the tests now"}, "timestamp": 1711000060000}
+{"type": "tool_use", "tool_name": "Bash", "message": {"content": "npm test"}, "timestamp": 1711000070000}
+{"type": "human", "message": {"content": "I said use pnpm! pnpm test, not npm test"}, "timestamp": 1711000080000}
+{"type": "assistant", "message": {"content": "Sorry about that. Running pnpm test now."}, "timestamp": 1711000090000}
+{"type": "human", "message": {"content": "Also never modify the migrations folder directly"}, "timestamp": 1711000100000}
+{"type": "assistant", "message": {"content": "Understood, I'll avoid modifying the migrations folder."}, "timestamp": 1711000110000}
+{"type": "human", "message": {"content": "Use ast-grep for code searching, not ripgrep"}, "timestamp": 1711000120000}
+{"type": "assistant", "message": {"content": "Got it, I'll use ast-grep for structural code searches."}, "timestamp": 1711000130000}

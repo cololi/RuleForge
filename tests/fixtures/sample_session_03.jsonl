@@ -1,0 +1,11 @@
+{"type": "human", "message": {"content": "Fix the bug in the checkout flow"}, "timestamp": 1711200000000}
+{"type": "assistant", "message": {"content": "Let me install the dependencies. Running npm install..."}, "timestamp": 1711200010000}
+{"type": "human", "message": {"content": "Please use pnpm, we always use pnpm in this project"}, "timestamp": 1711200020000}
+{"type": "assistant", "message": {"content": "Right, using pnpm."}, "timestamp": 1711200030000}
+{"type": "human", "message": {"content": "Now search for the PaymentProcessor class"}, "timestamp": 1711200040000}
+{"type": "tool_use", "tool_name": "Bash", "message": {"content": "grep -r 'PaymentProcessor' src/"}, "timestamp": 1711200050000}
+{"type": "human", "message": {"content": "Use ast-grep for this, not grep"}, "timestamp": 1711200060000}
+{"type": "assistant", "message": {"content": "Using ast-grep to find PaymentProcessor."}, "timestamp": 1711200070000}
+{"type": "human", "message": {"content": "And remember, always use functional components"}, "timestamp": 1711200080000}
+{"type": "assistant", "message": {"content": "Of course, functional components only."}, "timestamp": 1711200090000}
+{"type": "human", "message": {"content": "Don't ever modify the migrations folder"}, "timestamp": 1711200100000}

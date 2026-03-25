@@ -1,0 +1,13 @@
+{"type": "human", "message": {"content": "Create a new API endpoint for fetching orders"}, "timestamp": 1711100000000}
+{"type": "assistant", "message": {"content": "I'll create a new endpoint. Let me install the dependencies first with npm install."}, "timestamp": 1711100010000}
+{"type": "human", "message": {"content": "Use pnpm, not npm. I've told you before."}, "timestamp": 1711100020000}
+{"type": "assistant", "message": {"content": "Sorry, using pnpm install now."}, "timestamp": 1711100030000}
+{"type": "human", "message": {"content": "Write a test for this endpoint"}, "timestamp": 1711100040000}
+{"type": "assistant", "message": {"content": "Here's a test using a class-based test pattern."}, "timestamp": 1711100050000}
+{"type": "human", "message": {"content": "Don't use class components or class-based patterns. Always use functional style."}, "timestamp": 1711100060000}
+{"type": "assistant", "message": {"content": "Updated to functional style."}, "timestamp": 1711100070000}
+{"type": "human", "message": {"content": "Never modify files in /migrations/ directly"}, "timestamp": 1711100080000}
+{"type": "assistant", "message": {"content": "Understood, I won't touch migration files."}, "timestamp": 1711100090000}
+{"type": "human", "message": {"content": "Search the codebase for similar patterns"}, "timestamp": 1711100100000}
+{"type": "tool_use", "tool_name": "Bash", "message": {"content": "rg 'orderService' --type ts"}, "timestamp": 1711100110000}
+{"type": "human", "message": {"content": "Use ast-grep instead of ripgrep for code search"}, "timestamp": 1711100120000}
